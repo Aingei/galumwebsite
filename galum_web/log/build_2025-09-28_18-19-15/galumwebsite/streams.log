@@ -1,0 +1,27 @@
+[0.346s] Invoking command in '/home/aingei/galumwebsite/galum_web/src/galumwebsite': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(galum_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/aingei/galumwebsite/galum_web/build/galumwebsite/prefix_override:/home/aingei/galum_ws/galum_venv/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(galum_venv) /home/aingei/galum_ws/galum_venv/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/galumwebsite build --build-base /home/aingei/galumwebsite/galum_web/build/galumwebsite/build install --record /home/aingei/galumwebsite/galum_web/build/galumwebsite/install.log --single-version-externally-managed install_data
+[0.492s] running egg_info
+[0.499s] writing ../../build/galumwebsite/galumwebsite.egg-info/PKG-INFO
+[0.500s] writing dependency_links to ../../build/galumwebsite/galumwebsite.egg-info/dependency_links.txt
+[0.500s] writing requirements to ../../build/galumwebsite/galumwebsite.egg-info/requires.txt
+[0.500s] writing top-level names to ../../build/galumwebsite/galumwebsite.egg-info/top_level.txt
+[0.517s] reading manifest file '../../build/galumwebsite/galumwebsite.egg-info/SOURCES.txt'
+[0.518s] writing manifest file '../../build/galumwebsite/galumwebsite.egg-info/SOURCES.txt'
+[0.518s] running build
+[0.518s] running build_py
+[0.518s] copying galumwebsite/__init__.py -> /home/aingei/galumwebsite/galum_web/build/galumwebsite/build/lib/galumwebsite
+[0.518s] copying galumwebsite/system_stats_node_pi5.py -> /home/aingei/galumwebsite/galum_web/build/galumwebsite/build/lib/galumwebsite
+[0.518s] running install
+[0.522s] running install_lib
+[0.530s] running install_data
+[0.530s] copying resource/galumwebsite -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/ament_index/resource_index/packages
+[0.530s] copying package.xml -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite
+[0.531s] copying launch/camera_web.launch.py -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/launch
+[0.531s] copying www/test.html -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/www
+[0.531s] copying www/style.css -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/www
+[0.531s] copying www/script.js -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/www
+[0.531s] running install_egg_info
+[0.539s] removing '/home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite-0.0.0-py3.12.egg-info' (and everything under it)
+[0.539s] Copying ../../build/galumwebsite/galumwebsite.egg-info to /home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite-0.0.0-py3.12.egg-info
+[0.539s] running install_scripts
+[0.555s] writing list of installed files to '/home/aingei/galumwebsite/galum_web/build/galumwebsite/install.log'
+[0.570s] Invoked command in '/home/aingei/galumwebsite/galum_web/src/galumwebsite' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(galum_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/aingei/galumwebsite/galum_web/build/galumwebsite/prefix_override:/home/aingei/galum_ws/galum_venv/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(galum_venv) /home/aingei/galum_ws/galum_venv/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/galumwebsite build --build-base /home/aingei/galumwebsite/galum_web/build/galumwebsite/build install --record /home/aingei/galumwebsite/galum_web/build/galumwebsite/install.log --single-version-externally-managed install_data

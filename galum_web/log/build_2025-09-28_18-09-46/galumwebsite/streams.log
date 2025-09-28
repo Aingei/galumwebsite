@@ -1,0 +1,37 @@
+[0.366s] Invoking command in '/home/aingei/galumwebsite/galum_web/src/galumwebsite': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(galum_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/aingei/galumwebsite/galum_web/build/galumwebsite/prefix_override:/home/aingei/galum_ws/galum_venv/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(galum_venv) /home/aingei/galum_ws/galum_venv/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/galumwebsite build --build-base /home/aingei/galumwebsite/galum_web/build/galumwebsite/build install --record /home/aingei/galumwebsite/galum_web/build/galumwebsite/install.log --single-version-externally-managed install_data
+[0.503s] running egg_info
+[0.511s] creating ../../build/galumwebsite/galumwebsite.egg-info
+[0.511s] writing ../../build/galumwebsite/galumwebsite.egg-info/PKG-INFO
+[0.511s] writing dependency_links to ../../build/galumwebsite/galumwebsite.egg-info/dependency_links.txt
+[0.511s] writing requirements to ../../build/galumwebsite/galumwebsite.egg-info/requires.txt
+[0.511s] writing top-level names to ../../build/galumwebsite/galumwebsite.egg-info/top_level.txt
+[0.512s] writing manifest file '../../build/galumwebsite/galumwebsite.egg-info/SOURCES.txt'
+[0.528s] reading manifest file '../../build/galumwebsite/galumwebsite.egg-info/SOURCES.txt'
+[0.529s] writing manifest file '../../build/galumwebsite/galumwebsite.egg-info/SOURCES.txt'
+[0.529s] running build
+[0.529s] running build_py
+[0.529s] creating /home/aingei/galumwebsite/galum_web/build/galumwebsite/build/lib/galumwebsite
+[0.529s] copying galumwebsite/__init__.py -> /home/aingei/galumwebsite/galum_web/build/galumwebsite/build/lib/galumwebsite
+[0.529s] copying galumwebsite/system_stats_node_pi5.py -> /home/aingei/galumwebsite/galum_web/build/galumwebsite/build/lib/galumwebsite
+[0.529s] running install
+[0.532s] running install_lib
+[0.540s] creating /home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite
+[0.540s] copying /home/aingei/galumwebsite/galum_web/build/galumwebsite/build/lib/galumwebsite/__init__.py -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite
+[0.540s] copying /home/aingei/galumwebsite/galum_web/build/galumwebsite/build/lib/galumwebsite/system_stats_node_pi5.py -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite
+[0.540s] byte-compiling /home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite/__init__.py to __init__.cpython-312.pyc
+[0.540s] byte-compiling /home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite/system_stats_node_pi5.py to system_stats_node_pi5.cpython-312.pyc
+[0.542s] running install_data
+[0.542s] creating /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/ament_index/resource_index/packages
+[0.542s] copying resource/galumwebsite -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/ament_index/resource_index/packages
+[0.542s] copying package.xml -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite
+[0.542s] creating /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/launch
+[0.542s] copying launch/camera_web.launch.py -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/launch
+[0.542s] creating /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/www
+[0.542s] copying www/test.html -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/www
+[0.543s] copying www/style.css -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/www
+[0.543s] copying www/script.js -> /home/aingei/galumwebsite/galum_web/install/galumwebsite/share/galumwebsite/www
+[0.543s] running install_egg_info
+[0.550s] Copying ../../build/galumwebsite/galumwebsite.egg-info to /home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages/galumwebsite-0.0.0-py3.12.egg-info
+[0.550s] running install_scripts
+[0.566s] writing list of installed files to '/home/aingei/galumwebsite/galum_web/build/galumwebsite/install.log'
+[0.581s] Invoked command in '/home/aingei/galumwebsite/galum_web/src/galumwebsite' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(galum_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/aingei/galumwebsite/galum_web/build/galumwebsite/prefix_override:/home/aingei/galum_ws/galum_venv/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/aingei/galumwebsite/galum_web/install/galumwebsite/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(galum_venv) /home/aingei/galum_ws/galum_venv/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/galumwebsite build --build-base /home/aingei/galumwebsite/galum_web/build/galumwebsite/build install --record /home/aingei/galumwebsite/galum_web/build/galumwebsite/install.log --single-version-externally-managed install_data

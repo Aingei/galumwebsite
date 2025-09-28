@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard ตัวอย่าง</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+
+    .tab-content {
+      display: none;
+      background-color: #fff;
+      border: 2px solid #333;
+      border-radius: 10px;
+      padding: 20px;
+      width: 80%;
+      max-width: 600px;
+      margin-top: 20px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      border: 1px solid #333;
+      background-color: #eee;
+    }
+
+    button:hover {
+      background-color: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Dashboard ตัวอย่าง</h1>
+
+  <!-- หน้าแรก -->
+  <div id="home" class="tab-content active">
+    <p>ยินดีต้อนรับ! เลือกข้อมูลที่ต้องการดู:</p>
+    <button onclick="showTab('chicken')">ข้อมูลไก่</button>
+    <button onclick="showTab('pig')">ข้อมูลหมู</button>
+  </div>
+
+  <!-- Tab ข้อมูลไก่ -->
+  <div id="chicken" class="tab-content">
+    <h2>ข้อมูลไก่</h2>
+    <p>จำนวนไก่: <span id="chicken-count">10</span></p>
+    <button onclick="backHome()">กลับหน้าแรก</button>
+  </div>
+
+  <!-- Tab ข้อมูลหมู -->
+  <div id="pig" class="tab-content">
+    <h2>ข้อมูลหมู</h2>
+    <p>จำนวนหมู: <span id="pig-count">5</span></p>
+    <button onclick="backHome()">กลับหน้าแรก</button>
+  </div>
+
+  <script>
+    function showTab(tabName) {
+      // ซ่อนทุก tab
+      const tabs = document.querySelectorAll('.tab-content');
+      tabs.forEach(tab => tab.classList.remove('active'));
+
+      // แสดง tab ที่เลือก
+      document.getElementById(tabName).classList.add('active');
+    }
+
+    function backHome() {
+      showTab('home');
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ตรวจสอบ Device ID ของกล้อง</title>
+</head>
+<body>
+  <h1>Device ID ของกล้องทั้งหมด</h1>
+  <ul id="cameraList"></ul>
+
+  <script>
+    async function listCameraIds() {
+      try {
+        // ขอสิทธิ์กล้องก่อนเพื่อให้ browser ให้ label/deviceId
+        const stream = await navigator.mediaDevices.getUserMedia({ video: true });
+        stream.getTracks().forEach(track => track.stop()); // ปิดชั่วคราว
+
+        const devices = await navigator.mediaDevices.enumerateDevices();
+        const videoInputs = devices.filter(d => d.kind === 'videoinput');
+        const list = document.getElementById('cameraList');
+        list.innerHTML = '';
+
+        videoInputs.forEach(d => {
+          const li = document.createElement('li');
+          li.textContent = `Device ID: ${d.deviceId} | Label: ${d.label}`;
+          list.appendChild(li);
+          console.log(d.deviceId, d.label); // log ใน console ด้วย
+        });
+
+        if(videoInputs.length === 0) {
+          list.innerHTML = '<li>ไม่พบกล้อง</li>';
+        }
+      } catch(err) {
+        console.error(err);
+        alert("ไม่สามารถเข้ากล้องได้: " + err.message);
+      }
+    }
+
+    listCameraIds();
+  </script>
+</body>
+</html>
